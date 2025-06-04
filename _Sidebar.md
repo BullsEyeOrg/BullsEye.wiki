@@ -12,7 +12,7 @@
   How we keep the lights on (and the servers running)
 - 🏗️ [[Architecture]]  
   The technical deep dive for masochists
-- ✅ [[Tasks / Todo List]]  
+- ✅ [[Todo List]]  
   What’s pending, what’s burning, and who’s guilty
 - 🤝 [[Contributing]]  
   Join the chaos, we have cookies\*
