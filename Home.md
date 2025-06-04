@@ -2,19 +2,6 @@
 
 *"Making bad decisions faster with AI"*
 
-## 📚 Navigation
-
-- 📋 **[[Research](./research)]** - What we're actually going to build vs what we dream about
-- 🗺️ **[[Roadmap](./roadmap)]** - Our master plan (subject to reality checks)
-- 🧩 **[[Components](./components)]** - The building blocks that hopefully work together
-- 💰 **[[Funding](./funding)]** - How we keep the lights on (and the servers running)
-- 🏗️ **[[Architecture](./architecture)]** - The technical deep dive for masochists
-- 🤝 **[[Contributing](./contributing)]** - Join the chaos, we have cookies*
-
-*Cookies not guaranteed
-
----
-
 ## 🤖 What Even Is This?
 
 Welcome to **BullsEye** - the open-source project that's basically trying to teach AI how to trade without losing your life savings. We're building a chatbot that integrates with Zerodha's Kite API using **Model Context Protocol (MCP)** because apparently, someone thought it was a good idea to let artificial intelligence handle money. *What could go wrong?*
