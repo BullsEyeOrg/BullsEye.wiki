@@ -5,7 +5,7 @@ Because no great project started with "we have it all figured out" — welcome t
 
 ---
 
-## 🚧 [Phase 1: The Sacred Five Components](./research/phase1)
+## 🚧 [Phase 1: The Sacred Five Components](./Phase-1)
 
 We begin by building the foundation. Not because it's glamorous — but because chaos needs structure.
 
@@ -20,7 +20,7 @@ We begin by building the foundation. Not because it's glamorous — but because 
 
 ---
 
-## 💻 [Phase 2: From Web App to Desktop Zen](./research/phase2)
+## 💻 [Phase 2: From Web App to Desktop Zen](./Phase-2)
 
 Because some people still panic when they see a terminal or a browser tab labeled "localhost".
 
@@ -32,7 +32,7 @@ Because some people still panic when they see a terminal or a browser tab labele
 
 ---
 
-## 🧾 [Phase 3: News Sentiment, Scoreboards & Financial Philosophy](./research/phase3)
+## 🧾 [Phase 3: News Sentiment, Scoreboards & Financial Philosophy](./Phase-3)
 
 This is where it gets spicy. We go beyond numbers into **narratives**.
 
@@ -47,7 +47,7 @@ This is where it gets spicy. We go beyond numbers into **narratives**.
 
 ---
 
-## 🏛️ [Phase 4: Open Source Research Org](./research/phase4)
+## 🏛️ [Phase 4: Open Source Research Org](./Phase-4)
 
 We stop being a side project and start being a **movement** (or at least a GitHub org with ambition).
 
