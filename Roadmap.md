@@ -5,7 +5,7 @@ This is our not-so-linear plan for turning ideas into features, features into to
 
 ---
 
-## 🚧 Phase 1: Foundation & Core Modules
+## 🚧 [Phase : Foundation & Core Modules](./Plan-Phase-1)
 
 🎯 Goal: Deliver a **fully browser-based app** that handles basic financial research without us having to pay for databases or hosting.
 
@@ -21,13 +21,13 @@ This is our not-so-linear plan for turning ideas into features, features into to
 
 ---
 
-## 🖥️ Phase 2: Local Desktop Appification
+## 🖥️ [Phase 2: Local Desktop Appification](./Plan-Phase-2)
 
 🎯 Goal: Create a cross-platform desktop version using something cooler than Electron (or not).
 
 ### 🛠️ Milestones
 
-- [ ] ⚙️ Wrap the web app in Electron or Tauri (depending on who wins the tech fight)
+- [ ] ⚙️ Wrap the web app in Tauri (depending on who wins the tech fight)
 - [ ] 📦 Add local storage support for datasets & config (SQLite, filesystem, scrolls)
 - [ ] 📴 Make sure it works offline like it’s 1999
 - [ ] 🧼 Improve UX to the point where people think we had a designer (we didn’t)
@@ -35,7 +35,7 @@ This is our not-so-linear plan for turning ideas into features, features into to
 
 ---
 
-## 🧠 Phase 3: Sentiment Meets Spreadsheets
+## 🧠 [Phase 3: Sentiment Meets Spreadsheets](./Plan-Phase-3)
 
 🎯 Goal: Combine financials + news sentiment + scoring into something that feels dangerously like insight.
 
@@ -51,7 +51,7 @@ This is our not-so-linear plan for turning ideas into features, features into to
 
 ---
 
-## 🏛️ Phase 4: Open Source Research Org
+## 🏛️ [Phase 4: Open Source Research Org](./Plan-Phase-4)
 
 🎯 Goal: Graduate from project to philosophy. Become the **Notion of Finance Nerds**.
 
