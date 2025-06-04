@@ -5,7 +5,7 @@ This is our not-so-linear plan for turning ideas into features, features into to
 
 ---
 
-## 🚧 [Phase : Foundation & Core Modules](./Plan-Phase-1)
+## 🚧 [Phase 1: Foundation & Core Modules](./Plan-Phase-1)
 
 🎯 Goal: Deliver a **fully browser-based app** that handles basic financial research without us having to pay for databases or hosting.
 
